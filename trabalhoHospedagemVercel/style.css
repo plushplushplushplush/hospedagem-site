@@ -1,0 +1,86 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+.botaoTopo{
+    display: flex;
+    bottom: 20px;
+    right: 20px;
+    position: fixed;
+}
+header{
+    background-image: url(img/funilaria\ e\ pintura.jpg);
+    display: flex;
+    width: 100%;
+    height: 50pc;
+
+    font-size: 40px;    
+}
+header h3{
+    align-self: flex-end;
+}
+
+article{
+    background-color: lightslategrey;
+}
+nav{
+    background-color: purple;
+    display: flex;
+    width: 50%;
+    flex-direction: row;
+    margin: 20px;
+    margin-bottom: 10%;
+    gap: 10%;
+    justify-self: center;
+    justify-content: center;
+    border-radius: 30px;
+    
+}
+nav a{
+    transition: all 0.5s ease;
+}
+nav a:hover{
+    transform: scale(1.2) rotate(5deg);
+    
+}
+.sobre, .servicos, .comentarios, .contatos{
+    background-color: wheat;
+    margin: 30px;
+    border-radius: 10px;
+    justify-content: center;
+    align-content: center;
+    box-shadow: 5px 5px (0, 0, 0, 0.5);
+        h2{
+            margin-left: 30px;
+        }
+}
+.redes{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin: 10px;
+    margin-left: 20px;
+}
+.redes a{
+    border-radius: 20%;
+    background-color: rgba(128, 128, 128, 0.1);
+    transition: all 0.3s ease;
+}
+.redes a:hover{
+    background-color: rgba(128, 128, 128, 0.5);
+    transform: scale(1.3);
+}
+.infos{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin: 10px;
+    margin-top: 50px;
+    margin-left: 20px;
+}
